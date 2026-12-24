@@ -8,6 +8,7 @@ Night delivery averaged **INR -24.36 contribution per order**, versus **INR 94.8
 
 ## Deliverables
 
+- [Live Streamlit dashboard](https://zippto-night-owl-sohans21.streamlit.app/)
 - [Analysis report](results/zippto_analysis_report.pdf) with the 12 answers and SQL appendix
 - [One-page CFO memo](results/cfo_memo.pdf)
 - [Answer table](results/answers.md) and [executable queries](sql/answers.sql)
@@ -37,7 +38,7 @@ The pipeline downloads the supplied v1.1 ZIP from the brief's public URL and ver
 
 ## Deploy the dashboard
 
-On Streamlit Community Cloud, create an app from this public GitHub repository, select the main branch and `app.py`, and choose Python 3.12. The app builds the database on first startup. The public deployment URL belongs here once the app is deployed.
+The app is deployed on Streamlit Community Cloud from the main branch and `app.py` using Python 3.12. The app builds the database on first startup.
 
 The operating tab filters by city, hour band, launch week and experiment group. Select a city and date for order-level drill-down and CSV export. Repeat rate is the share of customers with at least two orders in the current selection. The experiment tab always shows the full randomized population.
 
