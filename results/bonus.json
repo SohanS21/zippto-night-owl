@@ -1,0 +1,36 @@
+{
+  "night_users": 8968,
+  "other_assigned_users": 33032,
+  "day_orders_per_user": {
+    "treatment": 3.4391168599464765,
+    "control": 3.437303221118915,
+    "difference": 0.001813638827561359,
+    "ci95": [
+      -0.06944297812014504,
+      0.07307025577526775
+    ],
+    "p": 0.9602110190431956
+  },
+  "weekly_night_orders": [
+    3946,
+    3766,
+    3791,
+    3560,
+    3538,
+    3637,
+    3567,
+    3538
+  ],
+  "backtest_mae": {
+    "last_week": 55.0,
+    "trailing_four_mean": 89.125
+  },
+  "selected_method": "last_week",
+  "forecast_weeks_9_to_12": [
+    3538.0,
+    3538.0,
+    3538.0,
+    3538.0
+  ],
+  "caveat": "Night-user comparison is observational. Forecast has only eight training weeks and four backtest errors."
+}

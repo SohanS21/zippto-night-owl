@@ -1,0 +1,450 @@
+{
+  "answers": {
+    "Q1": [
+      {
+        "delivered_orders": 316981
+      }
+    ],
+    "Q2": [
+      {
+        "city": "Bengaluru",
+        "net_gmv_inr": 32123771.74
+      },
+      {
+        "city": "Mumbai",
+        "net_gmv_inr": 29164027.49
+      },
+      {
+        "city": "Gurugram",
+        "net_gmv_inr": 17017372.66
+      },
+      {
+        "city": "Hyderabad",
+        "net_gmv_inr": 16815852.52
+      }
+    ],
+    "Q3": [
+      {
+        "night_share_pct": 16.8904
+      }
+    ],
+    "Q4": [
+      {
+        "period": "Day",
+        "aov_inr": 575.3
+      },
+      {
+        "period": "Night",
+        "aov_inr": 475.08
+      }
+    ],
+    "Q5": [
+      {
+        "period": "Day",
+        "on_time_pct": 66.584
+      },
+      {
+        "period": "Night",
+        "on_time_pct": 80.3122
+      }
+    ],
+    "Q6": [
+      {
+        "period": "Day",
+        "cm_per_order_inr": 94.88
+      },
+      {
+        "period": "Night",
+        "cm_per_order_inr": -24.36
+      }
+    ],
+    "Q7": [
+      {
+        "city": "Hyderabad",
+        "night_cm_per_order_inr": -54.67
+      },
+      {
+        "city": "Gurugram",
+        "night_cm_per_order_inr": -53.49
+      },
+      {
+        "city": "Mumbai",
+        "night_cm_per_order_inr": -12.34
+      },
+      {
+        "city": "Bengaluru",
+        "night_cm_per_order_inr": -4.69
+      }
+    ],
+    "Q8": [
+      {
+        "night_users": 8968,
+        "repeat_users": 7687,
+        "repeat_pct": 85.7159
+      }
+    ],
+    "Q9": [
+      {
+        "period": "Day",
+        "refund_pct": 1.8104
+      },
+      {
+        "period": "Night",
+        "refund_pct": 2.7188
+      }
+    ],
+    "Q10": [
+      {
+        "duplicate_rows_removed": 3702
+      }
+    ],
+    "Q11": [
+      {
+        "raw_utc_rows": 102224
+      }
+    ],
+    "Q12": [
+      {
+        "experiment_group": "control",
+        "assigned_users": 20902,
+        "night_orders": 13589,
+        "orders_per_user": 0.6501291742416994,
+        "lift_pct": 14.855
+      },
+      {
+        "experiment_group": "free_delivery",
+        "assigned_users": 21098,
+        "night_orders": 15754,
+        "orders_per_user": 0.74670584889563,
+        "lift_pct": 14.855
+      }
+    ]
+  },
+  "quality": {
+    "raw_rows": 340249,
+    "distinct_order_ids": 336547,
+    "duplicate_rows_removed": 3702,
+    "exact_duplicate_rows": 1133,
+    "raw_utc": 102224,
+    "raw_ist": 238025,
+    "dedup_utc": 100367,
+    "raw_test": 917,
+    "dedup_test": 900,
+    "dedup_cancelled": 8691,
+    "dedup_refund": 10005,
+    "dedup_delivered": 317851,
+    "clean_delivered": 316981,
+    "city_spellings_raw": 13,
+    "canonical_cities": 4,
+    "city_changed_raw": 102359,
+    "city_changed_dedup": 101201,
+    "unknown_store": 0,
+    "unmatched_refunds": 0,
+    "store_nights": 896,
+    "zero_order_store_nights": 0,
+    "fixed_cost": 2060800.0,
+    "unallocated_cost": 0,
+    "allocated_cost": 2060800.0,
+    "unassigned_since_launch": 0,
+    "invalid_timestamps": 0,
+    "source_timezone_mismatches": 0,
+    "missing_delivered_minutes": 0,
+    "night_orders_at_disabled_stores": 0,
+    "clean_city_labels_changed": 95205,
+    "duplicate_normalized_time_conflicts": 0,
+    "duplicate_value_conflicts": 0,
+    "negative_nonrefund_rows": 0,
+    "status_raw": [
+      {
+        "status": "CANCELLED",
+        "rows": 8793
+      },
+      {
+        "status": "DELIVERED",
+        "rows": 321328
+      },
+      {
+        "status": "REFUNDED",
+        "rows": 10128
+      }
+    ],
+    "status_dedup": [
+      {
+        "status": "CANCELLED",
+        "is_test": "False",
+        "rows": 8661
+      },
+      {
+        "status": "CANCELLED",
+        "is_test": "True",
+        "rows": 30
+      },
+      {
+        "status": "DELIVERED",
+        "is_test": "False",
+        "rows": 316981
+      },
+      {
+        "status": "DELIVERED",
+        "is_test": "True",
+        "rows": 870
+      },
+      {
+        "status": "REFUNDED",
+        "is_test": "False",
+        "rows": 10005
+      }
+    ],
+    "city_mapping": [
+      {
+        "raw_city": "BLR",
+        "canonical_city": "Bengaluru",
+        "rows": 11501
+      },
+      {
+        "raw_city": "Bangalore",
+        "canonical_city": "Bengaluru",
+        "rows": 11578
+      },
+      {
+        "raw_city": "Bengaluru",
+        "canonical_city": "Bengaluru",
+        "rows": 80300
+      },
+      {
+        "raw_city": "Bombay",
+        "canonical_city": "Mumbai",
+        "rows": 15687
+      },
+      {
+        "raw_city": "Gurgaon",
+        "canonical_city": "Gurugram",
+        "rows": 9228
+      },
+      {
+        "raw_city": "Gurugram",
+        "canonical_city": "Gurugram",
+        "rows": 42640
+      },
+      {
+        "raw_city": "Hyd",
+        "canonical_city": "Hyderabad",
+        "rows": 9035
+      },
+      {
+        "raw_city": "Hyderabad",
+        "canonical_city": "Hyderabad",
+        "rows": 42111
+      },
+      {
+        "raw_city": "Mumbai",
+        "canonical_city": "Mumbai",
+        "rows": 72839
+      },
+      {
+        "raw_city": "bengaluru ",
+        "canonical_city": "Bengaluru",
+        "rows": 11624
+      },
+      {
+        "raw_city": "gurugram",
+        "canonical_city": "Gurugram",
+        "rows": 9088
+      },
+      {
+        "raw_city": "hyderabad ",
+        "canonical_city": "Hyderabad",
+        "rows": 9041
+      },
+      {
+        "raw_city": "mumbai",
+        "canonical_city": "Mumbai",
+        "rows": 15577
+      }
+    ]
+  },
+  "experiment": {
+    "assigned": {
+      "free_delivery": 21098,
+      "control": 20902
+    },
+    "srm_chi2": 0.9146666666666666,
+    "srm_p": 0.33887923920748797,
+    "city_balance_chi2": 2.4061572696258606,
+    "city_balance_p": 0.4924894781041237,
+    "city_counts": {
+      "control": {
+        "Bengaluru": 7119,
+        "Gurugram": 3798,
+        "Hyderabad": 3731,
+        "Mumbai": 6254
+      },
+      "free_delivery": {
+        "Bengaluru": 7255,
+        "Gurugram": 3729,
+        "Hyderabad": 3727,
+        "Mumbai": 6387
+      }
+    },
+    "pre_orders_per_user": {
+      "treatment": 3.40757417764717,
+      "control": 3.4141230504257964,
+      "difference": -0.006548872778626258,
+      "ci95": [
+        -0.0648290719398331,
+        0.051731326382580586
+      ],
+      "p": 0.8256813902954211
+    },
+    "conversion": {
+      "treatment": 0.21528106929566784,
+      "control": 0.2117500717634676,
+      "difference": 0.0035309975322002363,
+      "ci95": [
+        -0.004307462219870004,
+        0.011369457284270476
+      ],
+      "p": 0.3772780318304536
+    },
+    "orders_per_assigned": {
+      "treatment": 0.74670584889563,
+      "control": 0.6501291742416994,
+      "difference": 0.0965766746539306,
+      "ci95": [
+        0.06696001601422703,
+        0.12619333329363416
+      ],
+      "p": 1.6609750493178342e-10
+    },
+    "aov": {
+      "treatment": 475.53594071346964,
+      "control": 474.54272205460296,
+      "difference": 0.9932186588666809,
+      "ci95": [
+        -4.206611396999961,
+        6.193048714733322
+      ],
+      "p": 0.7081211197598654
+    },
+    "margin_per_assigned": {
+      "treatment": -26.689822124451947,
+      "control": -7.262041145264219,
+      "difference": -19.427780979187727,
+      "ci95": [
+        -20.807283754708333,
+        -18.04827820366712
+      ],
+      "p": 5.1015228420425984e-166
+    },
+    "conditional_frequency": {
+      "treatment": 3.468516072214883,
+      "control": 3.070266606416629,
+      "difference": 0.39824946579825404,
+      "ci95": [
+        0.32913972624077575,
+        0.46735920535573233
+      ],
+      "p": 2.17114614430823e-29
+    },
+    "weekly": [
+      {
+        "week": 1,
+        "treatment": 0.10839890036970329,
+        "control": 0.07937039517749497,
+        "difference": 0.029028505192208315,
+        "ci95": [
+          0.022236390904423992,
+          0.035820619479992634
+        ],
+        "p": 5.607615646672936e-17
+      },
+      {
+        "week": 2,
+        "treatment": 0.10034126457484122,
+        "control": 0.07889197206008994,
+        "difference": 0.021449292514751278,
+        "ci95": [
+          0.014908988922082637,
+          0.02798959610741992
+        ],
+        "p": 1.307087471580762e-10
+      },
+      {
+        "week": 3,
+        "treatment": 0.09536448952507347,
+        "control": 0.08511147258635537,
+        "difference": 0.010253016938718093,
+        "ci95": [
+          0.0036518416095295504,
+          0.016854192267906635
+        ],
+        "p": 0.002333477508851661
+      },
+      {
+        "week": 4,
+        "treatment": 0.09043511233292255,
+        "control": 0.07903549899531145,
+        "difference": 0.011399613337611095,
+        "ci95": [
+          0.005113977438739535,
+          0.017685249236482653
+        ],
+        "p": 0.0003788447504040773
+      },
+      {
+        "week": 5,
+        "treatment": 0.08830220874016495,
+        "control": 0.08013587216534303,
+        "difference": 0.008166336574821922,
+        "ci95": [
+          0.0018534854891269171,
+          0.014479187660516927
+        ],
+        "p": 0.011232530703895932
+      },
+      {
+        "week": 6,
+        "treatment": 0.09166745663096028,
+        "control": 0.08147545689407712,
+        "difference": 0.010191999736883159,
+        "ci95": [
+          0.0038111110114219587,
+          0.016572888462344358
+        ],
+        "p": 0.0017452125101610927
+      },
+      {
+        "week": 7,
+        "treatment": 0.08797042373684709,
+        "control": 0.08185819538800115,
+        "difference": 0.006112228348845936,
+        "ci95": [
+          -0.0003056591735320479,
+          0.012530115871223919
+        ],
+        "p": 0.0619543304070757
+      },
+      {
+        "week": 8,
+        "treatment": 0.08422599298511707,
+        "control": 0.08425031097502632,
+        "difference": -2.4317989909247717e-05,
+        "ci95": [
+          -0.0063167418095277025,
+          0.006268105829709207
+        ],
+        "p": 0.9939562896733345
+      }
+    ],
+    "late_minus_early_effect": {
+      "treatment": -0.01827187411129017,
+      "control": 0.003923069562721271,
+      "difference": -0.02219494367401144,
+      "ci95": [
+        -0.027894445871286404,
+        -0.016495441476736473
+      ],
+      "p": 2.347921843834108e-14
+    }
+  }
+}
