@@ -98,7 +98,7 @@ with experiment:
         r=e[key]
         metrics.append({"Metric":label,"Free delivery":r["treatment"]*scale,"Control":r["control"]*scale,
           "Difference":r["difference"]*scale,"95% CI low":r["ci95"][0]*scale,
-          "95% CI high":r["ci95"][1]*scale,"p":r["p"]})
+          "95% CI high":r["ci95"][1]*scale,"p":format(r["p"], ".3g")})
     st.dataframe(pd.DataFrame(metrics).round(4),hide_index=True,width="stretch")
     st.write(f'Sample ratio check p = {e["srm_p"]:.3f}. City balance p = {e["city_balance_p"]:.3f}.')
     w=pd.DataFrame(e["weekly"])
