@@ -40,7 +40,7 @@ The pipeline downloads the supplied v1.1 ZIP from the brief's public URL and ver
 
 The app is deployed on Streamlit Community Cloud from the main branch and `app.py` using Python 3.12. The app builds the database on first startup.
 
-The operating tab filters by city, hour band, launch week and experiment group. Select a city and date for order-level drill-down and CSV export. Repeat rate is the share of customers with at least two orders in the current selection. The experiment tab always shows the full randomized population.
+The operating tab filters by city, hour band, launch week and experiment group. For a quick check, select Hyderabad, 00–03 Night, week 1 and free_delivery. The dashboard should show 392 orders, INR 471.07 AOV and INR -59.75 CM per order. Select a city and date for order-level drill-down and CSV export. Repeat rate is the share of customers with at least two orders in the current selection. The experiment tab always shows the full randomized population.
 
 ## Definitions and cleaning
 
